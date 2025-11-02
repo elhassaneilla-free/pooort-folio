@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #0a0b1a;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #00d4ff;
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #00d4ff;
+}
+
+/* Hero Section */
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    position: relative;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top right, #00d4ff, #6b00b6);
+    animation: gradientShift 10s infinite alternate;
+    z-index: -1;
+}
+
+@keyframes gradientShift {
+    0% { background: radial-gradient(circle at top right, #00d4ff, #6b00b6); }
+    100% { background: radial-gradient(circle at bottom left, #ff00c8, #0011ff); }
+}
+
+.profile-pic {
+    position: relative;
+    width: 230px;
+    height: 230px;
+    margin-bottom: 30px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00d4ff, #6b00b6, #ff00c8);
+    padding: 5px;
+    animation: linear infinite;
+}
+
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgba(255,255,255,0.2);
+}
+
+@keyframes spinGlow {
+    0% { transform: rotate(0deg); box-shadow: 0 0 20px #00d4ff; }
+    50% { box-shadow: 0 0 25px #ff00c8; }
+    100% { transform: rotate(360deg); box-shadow: 0 0 20px #00d4ff; }
+}
+
+.hero-content h1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* ensures perfect centering */
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h2 {
+    font-size: 1.5em;
+    font-weight: 400;
+    margin-bottom: 1em;
+    color: #ccc;
+}
+
+.hero-content button {
+    padding: 12px 30px;
+    font-size: 1em;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #00d4ff, #6b00b6);
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.hero-content button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00d4ff;
+}
+
+/* Section Styles */
+.content-section {
+    padding: 100px 60px;
+    text-align: center;
+}
+
+.content-section h2 {
+    font-size: 2em;
+    color: #00d4ff;
+    margin-bottom: 20px;
+}
+
+.content-section p, .content-section li {
+    font-size: 1.1em;
+    color: #ddd;
+    line-height: 1.6em;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.skills-grid div {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.skills-grid div:hover {
+    transform: translateY(-5px);
+    background: rgba(0, 212, 255, 0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.8);
+    font-size: 0.9em;
+    color: #aaa;
+}
+
+.profile-pic:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00d4ff, 0 0 40px #6b00b6;
+    transition: all 0.4s ease;
+}
+
+/* 🔹 Profile Picture adjustments */
+.profile-pic {
+  width: 280px;
+  height: 280px;
+  margin: 0 auto 35px auto; /* center horizontally */
+  transform: translateX(10px); /* move slightly to right */
+}
+
+/* 🔹 Download CV Button */
+.cv-btn {
+  display: inline-block;
+  margin: 15px 0;
+  padding: 12px 30px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ff00c8, #6b00b6);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cv-btn i {
+  margin-right: 8px;
+}
+
+.cv-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff00c8;
+}
